@@ -1,0 +1,25 @@
+# VisionGround — Python dependencies
+# ──────────────────────────────────────────────────────────────────────────────
+# IMPORTANT: Install PyTorch for CUDA 12.8 (RTX 5060 / Blackwell) FIRST:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+#
+# Then install the rest:
+#   pip install -r requirements.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+ultralytics
+supervision
+pyzmq
+opencv-python
+numpy
+
+# CLIP dependencies
+ftfy
+regex
+tqdm
+
+# CLIP itself (from source — not on PyPI)
+# git+https://github.com/openai/CLIP.git
+
+# Pillow is a CLIP dependency (image preprocessing)
+pillow
